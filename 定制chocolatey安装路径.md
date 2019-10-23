@@ -35,10 +35,9 @@ d:\chocolatey\lib
 > `d:\chocolatey` 是我上面定制的 `chocolatey` 的安装路径。
 
 似乎不能修改解压路径，还没弄懂，`chocolatey` 有一段解释：
-```
-A portable application is something that doesn't require a native installer to use. In other words, it is not “installed” on your system (where you can go to uninstall in the control panel). It also requires no administrative access for the package install.
-Portable applications end up in the %ChocolateyInstall%/lib (i. e. C:\ProgramData\Chocolatey\lib) folder yes, but they get a "shim" to put them on the path of the machine. This behavior is very much to how Chocolatey works and is not configurable (the directory). Where the portable apps end up is still going to be %ChocolateyInstall%/lib no matter where you move the directory, unless a package itself unpacks the portable app elsewhere (as in the case of git-tfs).
-```
+
+`A portable application is something that doesn't require a native installer to use. In other words, it is not “installed” on your system (where you can go to uninstall in the control panel). It also requires no administrative access for the package install.
+Portable applications end up in the %ChocolateyInstall%/lib (i. e. C:\ProgramData\Chocolatey\lib) folder yes, but they get a "shim" to put them on the path of the machine. This behavior is very much to how Chocolatey works and is not configurable (the directory). Where the portable apps end up is still going to be %ChocolateyInstall%/lib no matter where you move the directory, unless a package itself unpacks the portable app elsewhere (as in the case of git-tfs).`
 
 对于 `portable` 类型的安装文件，`chocolatey` 会在 `d:\chocolatey\bin` 下面添加执行可以执行文件的快捷方式，所以我们需要将此目录添加到环境变量中，以方便通过运行命令快速启动程序。
 
